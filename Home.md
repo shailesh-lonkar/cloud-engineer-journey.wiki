@@ -6,10 +6,12 @@
 * Hard Disk
 * SMPS 
 * Cooling System
-* CPU
+* CPU(sockets)
 * Storage(RAM/ROM/Cache)
 * Expansion Slots(PCIe)
 * DDR Slots(SIMM/DIMM)
+* Motherboard Ports
+* Power Connectors(ex. P4 is CPU power connector, ATX power connector)
 
 
 ### Operating System:
@@ -26,5 +28,10 @@
 * OSI Model
 * TCP/IP Protocol Suit
 * Transmission Media
+* Transmission Modes
 * Cable Making
+* How to create an Ethernet Cable
+* Network Devices
+* Network Topology
+
 
