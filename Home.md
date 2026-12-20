@@ -54,7 +54,7 @@
 * Password Recovery
 * crypto key generate rsa - one type of encryption which use domain name.
 
-**** Routing Protocols 
+## Routing Protocols 
 * Static Routing Protocol 
 * DHCP
 * RIP -Use VLSM and configure RIP protocol with DHCP
